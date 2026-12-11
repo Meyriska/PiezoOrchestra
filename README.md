@@ -75,6 +75,7 @@ https://github.com/user-attachments/assets/e7753eda-e220-4741-98c7-0249963bd43f
 2. Обратный расчет номиналов резисторов под нужную частоту ноты и коэффициент заполнения ($D$).
 3. Расчет коэффициента заполнения импульсов.
 
+[**Репозиторий с калькулятором**](https://github.com/Meyriska/calc-555 "Тык")
 [**Калькулятор**](https://meyriska.github.io/PiezoOrchestra/ "Тык")
 
 <p align="center">
